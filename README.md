@@ -1,5 +1,11 @@
 # ElectroFISH downloads
 
+> **ElectroFISH has moved.** The installers and the source code are now together at
+> [github.com/zod1ach/electrofish](https://github.com/zod1ach/electrofish), and new versions are
+> published on its [Releases](https://github.com/zod1ach/electrofish/releases/latest) page.
+> This repository stays so that copies of the app already installed can still find their updates.
+
+
 Installers for **ElectroFISH** (ELECTROmagnetic Field Investigation of Submarine High voltage cables; called EM Calculator up to version 2.7), a desktop app for Windows and macOS that computes the magnetic and electric fields around subsea power cables. It was developed in the Electrical Power Engineering group at the University of Southampton.
 
 ## Install on Windows
@@ -61,4 +67,4 @@ The user manual is inside the app: **Help**, then **User manual**, or press F1.
 
 ## Source files
 
-This repository holds installers and release notes only. The "Source code" links that GitHub adds to every release hold this page and the install scripts, not the app. The app's source files are available on request.
+The source code is at [github.com/zod1ach/electrofish](https://github.com/zod1ach/electrofish), under the MIT licence.
